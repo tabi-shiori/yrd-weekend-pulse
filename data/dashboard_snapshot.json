@@ -1,10 +1,10 @@
 {
   "project": "YRD WEEKEND PULSE｜江浙沪周末活动雷达",
   "edition": "ISSUE 2026.49 · SUZHOU 1.5H HSR ISOCHRONE",
-  "updated_at": "2026-11-30 13:45:12",
+  "updated_at": "2026-12-01 02:04:54",
   "window_label": "2026.12.04 (周五) — 12.06 (周日) 及近期跨周档期",
   "weekend_window": {
-    "today": "2026-11-30",
+    "today": "2026-12-01",
     "friday": "2026-12-04",
     "sunday": "2026-12-06",
     "month_tag": "12月"
@@ -18,11 +18,11 @@
     "actions_cron": "Every 6 Hours (0 */6 * * *)"
   },
   "stats": {
-    "total_events": 398,
-    "active_weekend_events": 245,
-    "upcoming_events": 153,
-    "free_events": 16,
-    "archived_expired_events": 165,
+    "total_events": 397,
+    "active_weekend_events": 235,
+    "upcoming_events": 162,
+    "free_events": 11,
+    "archived_expired_events": 186,
     "total_cities": 6,
     "total_modules": 10,
     "total_venues": 20
@@ -41,7 +41,7 @@
       "svg_x": 420,
       "svg_y": 230,
       "ring": 0,
-      "count": 60
+      "count": 56
     },
     {
       "city": "无锡",
@@ -56,7 +56,7 @@
       "svg_x": 325,
       "svg_y": 175,
       "ring": 1,
-      "count": 63
+      "count": 61
     },
     {
       "city": "上海",
@@ -86,7 +86,7 @@
       "svg_x": 245,
       "svg_y": 130,
       "ring": 2,
-      "count": 40
+      "count": 39
     },
     {
       "city": "南京",
@@ -101,7 +101,7 @@
       "svg_x": 135,
       "svg_y": 85,
       "ring": 3,
-      "count": 73
+      "count": 77
     },
     {
       "city": "杭州",
@@ -116,7 +116,7 @@
       "svg_x": 385,
       "svg_y": 390,
       "ring": 3,
-      "count": 70
+      "count": 72
     }
   ],
   "modules": [
@@ -138,7 +138,7 @@
       "desc": "国际大牌与潮牌 Pop-up Store / 网红达人一日店长 / 核心街区打卡装置 / 联名主题咖啡厅",
       "best_window": "每周四晚或周五上午小红书按【最新】检索当周末新开快闪店",
       "formula": "城市名 + (仁恒仓街 OR 张园 OR 西岸 OR 天目里) + (快闪 OR 限时店 OR 一日店长)",
-      "count": 6
+      "count": 2
     },
     {
       "code": "C",
@@ -148,7 +148,7 @@
       "desc": "美术馆画廊当代特展 / 独立书店新书沙龙 / 原版音乐剧与实验戏剧 / 交响室内乐 / 艺术影展映后谈",
       "best_window": "每周三至周五查看周末排期；热门作家新书分享会需提前3-5天在书店公众号报名",
       "formula": "城市名 + (美术馆特展 OR 新书分享会 OR 音乐剧 OR 交响乐) + 本周末",
-      "count": 186
+      "count": 191
     },
     {
       "code": "D",
@@ -158,7 +158,7 @@
       "desc": "独立摇滚/爵士/电子/说唱巡演 / 单口喜剧脱口秀 / 即兴喜剧 / 漫才专场与开放麦",
       "best_window": "巡演开票后至演出当天（开演前2小时秀动/大麦/猫眼常有余票或现场票）",
       "formula": "城市名 + (Livehouse OR 山丘 OR 瓦肆 OR 1701 OR 脱口秀专场) + 本周末",
-      "count": 44
+      "count": 43
     },
     {
       "code": "E",
@@ -178,7 +178,7 @@
       "desc": "B站会员购6城漫展 / 单一IP同人Only展 / 谷子痛楼快闪 / 地下偶像 Idol Live / 电竞联赛主场",
       "best_window": "漫展与同人Only提前1-3周；主题谷子咖啡需提前在B站会员购或小程序预约时段",
       "formula": "城市名 + (漫展 OR 同人ONLY OR 痛楼 OR 谷子快闪 OR 地下偶像) + 本周末",
-      "count": 65
+      "count": 70
     },
     {
       "code": "G",
@@ -198,7 +198,7 @@
       "desc": "苏州园林夜游与红枫银杏季 / 厅堂昆曲与平江路评弹 / 古镇无人机烟花秀 / 古刹冬日祈福",
       "best_window": "提前1-3天预约园林夜场门票（周末黄金时段易约满）",
       "formula": "苏州 OR 无锡 + (拙政问雅 OR 网师园夜游 OR 拈花湾无人机 OR 天平山红枫 OR 评弹昆曲)",
-      "count": 27
+      "count": 22
     },
     {
       "code": "I",
@@ -218,7 +218,7 @@
       "desc": "黑珍珠/五星酒店主厨限时晚宴与冬日飨宴 / 马拉松与羽超联赛主场 / 亲子魔术剧场 / 博物馆奇妙夜",
       "best_window": "提前3-7天预订席位",
       "formula": "城市名 + (主厨晚宴 OR 亲子剧场 OR 马拉松 OR 联赛主场 OR 博物馆奇妙夜) + 周末",
-      "count": 31
+      "count": 30
     }
   ],
   "venues": [
@@ -232,7 +232,7 @@
       "official_accounts": "公众号：仁恒仓街 / 小红书：@仁恒仓街",
       "search_formula": "苏州 仁恒仓街 快闪 OR 一日店长 OR 市集 本周末",
       "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%8B%8F%E5%B7%9E%E4%BB%81%E6%81%92%E4%BB%93%E8%A1%97%E5%BF%AB%E9%97%AA",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_185bfdbc27",
@@ -244,7 +244,7 @@
       "official_accounts": "公众号：苏州竹辉环宇荟 / 小红书搜「十全街新店快闪」",
       "search_formula": "苏州 十全街 OR 竹辉环宇荟 快闪 OR 市集 OR 活动",
       "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%8B%8F%E5%B7%9E%E5%8D%81%E5%85%A8%E8%A1%97%E5%BF%AB%E9%97%AA%E5%B8%82%E9%9B%86",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_5bc86a3935",
@@ -256,7 +256,7 @@
       "official_accounts": "公众号：诚品生活苏州 / 诚品大步梯特展预告",
       "search_formula": "诚品生活苏州 展览 OR 沙龙 OR 分享会 OR 市集",
       "search_url": "https://www.eslitecorp.com/",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_e455b609b8",
@@ -268,7 +268,7 @@
       "official_accounts": "公众号：苏州文化艺术中心 / 苏州交响乐团",
       "search_formula": "苏州文化艺术中心 OR 苏州保利大剧院 OR 苏州湾大剧院 本周末演出",
       "search_url": "https://www.szsorch.com/shows-ticketing.html",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_7566bc2c18",
@@ -280,7 +280,7 @@
       "official_accounts": "秀动App搜「苏州山丘」/ 公众号：山丘LIVEHOUSE",
       "search_formula": "苏州 山丘livehouse OR 山丘展演空间 本周末",
       "search_url": "https://www.showstart.com/event/list?cityCode=320500",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_5c12e8631b",
@@ -292,7 +292,7 @@
       "official_accounts": "公众号：苏州本色美术馆（每月度周末市集排期）",
       "search_formula": "苏州 本色美术馆 市集 开放时间",
       "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%8B%8F%E5%B7%9E%E6%9C%AC%E8%89%B2%E7%BE%8E%E6%9C%AF%E9%A6%86%E5%B8%82%E9%9B%86",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_0ad91ec2be",
@@ -304,7 +304,7 @@
       "official_accounts": "公众号/小程序：君到苏州、苏州博物馆、苏州园林官微",
       "search_formula": "君到苏州 本周末活动 OR 拙政问雅 OR 狮子林菊花展",
       "search_url": "http://www.suzhou.gov.cn/",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_2f76295c1c",
@@ -316,7 +316,7 @@
       "official_accounts": "公众号/小程序：上海张园 / 静安文旅",
       "search_formula": "上海 张园 OR 南京西路 快闪 OR 一日店长 OR 展览 本周末",
       "search_url": "https://shanghaizhangyuan.df962388.com/",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_4fe8aea70c",
@@ -328,7 +328,7 @@
       "official_accounts": "公众号：西岸WESTBUND / 瓦肆VAS",
       "search_formula": "上海 西岸梦中心 OR 西岸美术馆 OR 油罐艺术中心 本周末",
       "search_url": "https://shanghai.douban.com/events/weekend-all",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_6624e16958",
@@ -340,7 +340,7 @@
       "official_accounts": "B站会员购上海站 / 公众号：百联ZX创趣场、上海静安大悦城",
       "search_formula": "上海 百联ZX OR 静安大悦城 快闪 OR 痛楼 OR 主题餐厅",
       "search_url": "https://show.bilibili.com/",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_5b8846dd69",
@@ -352,7 +352,7 @@
       "official_accounts": "公众号：上海话剧艺术中心、ROCKBUND洛克外滩源",
       "search_formula": "上海 安福路 OR 愚园路 OR 洛克外滩源 快闪 市集 本周末",
       "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8A%E6%B5%B7%E6%9C%AC%E5%91%A8%E6%9C%AB%E5%BF%AB%E9%97%AA%E5%B8%82%E9%9B%86",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_6703f9344d",
@@ -364,7 +364,7 @@
       "official_accounts": "官网：neccsh.com / 公众号：国家会展中心上海",
       "search_formula": "上海国家会展中心 2026年11月 展会排期",
       "search_url": "https://www.neccsh.com/cecsh/exhibitioninfo/exhibitionlist.jspx",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_f39c526ece",
@@ -376,7 +376,7 @@
       "official_accounts": "小程序：拈花码（每日实时演出排期）",
       "search_formula": "无锡 拈花湾 无人机 亮塔仪式 演出时间表",
       "search_url": "https://tw.trip.com/moments/theme/poi-nianhua-bay-23822661-performances-990135/",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_15e3ab3d9d",
@@ -388,7 +388,7 @@
       "official_accounts": "公众号：无锡清名桥古运河景区、无锡运河汇",
       "search_formula": "无锡 南长街 OR 运河汇 市集 OR 快闪 OR 演出 本周末",
       "search_url": "https://www.douban.com/location/wuxi/events/weekend-all",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_ca158e403e",
@@ -400,7 +400,7 @@
       "official_accounts": "公众号：无锡大剧院、无锡惠山古镇",
       "search_formula": "无锡大剧院 OR 惠山古镇 本周末演出 菊花展",
       "search_url": "https://www.douban.com/location/wuxi/events/weekend-all",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_5a7a40835e",
@@ -412,7 +412,7 @@
       "official_accounts": "公众号/小程序：天目里OōEli、大屋顶文化",
       "search_formula": "杭州 天目里 OR 良渚大屋顶 展览 OR 市集 OR 演出 本周末",
       "search_url": "https://www.douban.com/location/hangzhou/events/weekend-all",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_661180aabc",
@@ -424,7 +424,7 @@
       "official_accounts": "公众号：杭州大剧院、杭州湖滨银泰in77",
       "search_formula": "杭州大剧院 OR 湖滨银泰in77 快闪 演出 本周末",
       "search_url": "https://hk.trip.com/events/3106622-hangzhou-grand-theatre-arts-collection/",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_497f26fe6f",
@@ -436,7 +436,7 @@
       "official_accounts": "公众号：常州青果巷、常州文旅",
       "search_formula": "常州 青果巷 OR 棉仓 OR 文化广场 市集 展览 本周末",
       "search_url": "https://www.douban.com/location/changzhou/events/weekend-all",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_46b56b337c",
@@ -448,7 +448,7 @@
       "official_accounts": "公众号：1701LiveHouse / 秀动App南京站",
       "search_formula": "南京 1701 Livehouse 本周末演出",
       "search_url": "https://www.douban.com/location/nanjing/events/weekend-all",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     },
     {
       "venue_id": "ven_9f976035a4",
@@ -460,7 +460,7 @@
       "official_accounts": "公众号：德基广场、德基艺术博物馆、江苏大剧院",
       "search_formula": "南京 德基广场 OR 江苏大剧院 OR 南京博物院 快闪 展览 本周末",
       "search_url": "https://www.douban.com/location/nanjing/events/weekend-all",
-      "updated_at": "2026-11-30 13:45:01"
+      "updated_at": "2026-12-01 02:04:38"
     }
   ],
   "search_formulas": [
@@ -566,42 +566,12 @@
       "source": "Trip.com演出票务 / 上海大剧院",
       "verify_status": "已核实",
       "url": "https://hk.trip.com/events/3181690-china-arts-collection/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "原版音乐剧",
         "剧院魅影",
         "百老汇经典",
         "上海大剧院"
-      ]
-    },
-    {
-      "event_id": "yrd_bd344cf93b12",
-      "seq": 2,
-      "city": "无锡",
-      "module_code": "A",
-      "category_name": "明星与顶流现场",
-      "title": "薛之谦《万兽之王》巡回演唱会·无锡站暨锡城票根文旅联动季",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 99",
-      "heat_score": 99,
-      "time_display": "11月13日-11月30日 演出日19:00及全天景区票根联动",
-      "start_date": "2026-11-13",
-      "end_date": "2026-11-30",
-      "district": "经开区·无锡奥体中心",
-      "venue": "无锡奥体中心及全市联动景区（拈花湾/惠山古镇/鼋头渚）",
-      "price": "¥317起（凭票根享全市景区半价）",
-      "is_free": "付费",
-      "highlights": "薛之谦《万兽之王》巡演在无锡奥体中心连开九场点燃锡城，11月13日至30日期间凭演唱会票根可享无锡国有收费景区、拈花湾及花星球首道门票半价及多家五星酒店专属礼遇。",
-      "suzhou_transit": "苏州高铁18分钟直达无锡站/无锡东站，换乘无锡地铁或演唱会接驳专线即达",
-      "source": "无锡市文广旅游局 / 盐城新闻网",
-      "verify_status": "已核实",
-      "url": "https://www.ycnews.cn/ycwx/2026/11-16/9k6WR8O1.html",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "薛之谦",
-        "万人体育场",
-        "票根半价福利",
-        "跨城观演"
       ]
     },
     {
@@ -626,7 +596,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1005507",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "IP展览",
         "预售中",
@@ -655,42 +625,12 @@
       "source": "新华报业网 / 苏州园林官方",
       "verify_status": "已核实",
       "url": "https://www.xhby.net/content/s6af6e58ae4b079b9eba7f18d.html",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "天平山五彩枫",
         "拙政问雅",
         "网师园夜游",
         "昆曲评弹"
-      ]
-    },
-    {
-      "event_id": "yrd_3b873e628e99",
-      "seq": 9,
-      "city": "无锡",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "无锡拈花湾「拈花十喜」秋夜游：3000架无人机烟花秀与非遗打铁花",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 97",
-      "heat_score": 97,
-      "time_display": "全天开放（夜游核心演艺18:00-21:00）",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-30",
-      "district": "滨湖区·马山拈花湾",
-      "venue": "禅意小镇·拈花湾（无锡市滨湖区环山西路68号）",
-      "price": "¥150起（持无锡演唱会票根享半价）",
-      "is_free": "付费",
-      "highlights": "11月拈花湾「拈花十喜」秋日演艺全面加场！白天体验宋风卖货郎互动、非遗顶缸，夜晚在微笑广场仰望3000架无人机冷烟花矩阵点亮夜空，搭配震撼人心的水上非遗打铁花与《拈花一笑》实景水幕光影秀。",
-      "suzhou_transit": "苏州自驾经沪常高速约1小时10分直达，或苏州高铁18分钟至无锡站换乘乐游2号线直达",
-      "source": "无锡市旅游局 / 搜狐文旅报道",
-      "verify_status": "已核实",
-      "url": "https://m.sohu.com/a/1101940785_121106832",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "拈花湾夜游",
-        "3000架无人机秀",
-        "非遗打铁花",
-        "禅意小镇"
       ]
     },
     {
@@ -715,72 +655,12 @@
       "source": "苏州工业园区管委会 / 新华日报",
       "verify_status": "已核实",
       "url": "http://www.sipac.gov.cn/szgyyq/mtjj/202611/ba0480c847284d24aaa138cfe4e6d203.shtml",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "红枫市集",
         "阳澄湖半岛",
         "植物手作",
         "免费打卡"
-      ]
-    },
-    {
-      "event_id": "yrd_61854fff9552",
-      "seq": 191,
-      "city": "上海",
-      "module_code": "B",
-      "category_name": "网红潮流与限时快闪",
-      "title": "宝可梦30周年上海盛典·筑梦工坊 & 非遗主题限时互动快闪",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 97",
-      "heat_score": 97,
-      "time_display": "2026.11.28 (周六) - 11.29 (周日) 10:00-21:00",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-30",
-      "district": "上海市核心商圈",
-      "venue": "宝可梦官方卡牌道馆 & 盛典联动快闪空间",
-      "price": "免费预约参与（通过“宝可梦卡牌会员”小程序）",
-      "is_free": "免费",
-      "highlights": "宝可梦30周年上海盛典特别企划！11月27日15:00起开放小程序预约，可携带心爱的宝可梦毛绒玩偶亲手制作专属庆贺缎带并体验非遗联名小课堂。",
-      "suzhou_transit": "苏州高铁25分钟直达上海虹桥/上海站，换乘市内地铁直达商圈",
-      "source": "宝可梦中国官方网站",
-      "verify_status": "已核实",
-      "url": "https://www.pokemon.cn/tcg/campaign/24816.html",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "宝可梦30周年",
-        "限时快闪",
-        "非遗手作",
-        "免费预约"
-      ]
-    },
-    {
-      "event_id": "yrd_c807824580fe",
-      "seq": 11,
-      "city": "苏州",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "“秋赴百园·菊绽狮林”2026苏州狮子林菊花展",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 96",
-      "heat_score": 96,
-      "time_display": "每日07:30-17:00（16:30停止入园）",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-30",
-      "district": "姑苏区·狮子林",
-      "venue": "苏州古典园林狮子林（姑苏区园林路23号）",
-      "price": "¥30（园林卡免票）",
-      "is_free": "付费",
-      "highlights": "苏州市园林和绿化管理局主办，3000余株名贵秋菊与狮子林假山奇石交相辉映，设六大特色展区，集中展示60余件苍劲盆景菊、80余棵悬崖菊及五米巨型塔菊。",
-      "suzhou_transit": "苏州本地地铁4号线北寺塔站或地铁6号线拙政园苏博站步行8分钟直达",
-      "source": "光明网 / 苏州市园林和绿化管理局",
-      "verify_status": "已核实",
-      "url": "https://photo.gmw.cn/2026-11/02/content_39081310.htm",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "古典园林",
-        "秋日赏菊",
-        "非遗盆景",
-        "摄影打卡"
       ]
     },
     {
@@ -805,7 +685,7 @@
       "source": "最酷马拉松网 / 苏州吴中文旅",
       "verify_status": "已核实",
       "url": "https://zuicool.com/event/25538",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "太湖1号公路",
         "秋日骑行",
@@ -835,7 +715,7 @@
       "source": "Trip.com / 拈花湾官方",
       "verify_status": "已核实",
       "url": "https://tw.trip.com/moments/theme/poi-nianhua-bay-23822661-performances-990135/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "无人机光影秀",
         "古镇夜游",
@@ -865,41 +745,11 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006109",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "主题餐厅",
         "预售中",
         "B站会员购"
-      ]
-    },
-    {
-      "event_id": "yrd_2d3bf5d1f511",
-      "seq": 17,
-      "city": "苏州",
-      "module_code": "B",
-      "category_name": "网红潮流与限时快闪",
-      "title": "苏州仁恒仓街「CJCJ超集仓」秋冬潮流快闪季 & 霍夫曼公共艺术打卡",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 95",
-      "heat_score": 95,
-      "time_display": "每日10:00-22:00（周末CJCJ Live露天快闪14:00-20:00）",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-30",
-      "district": "姑苏区·仁恒仓街",
-      "venue": "苏州仁恒仓街商业广场（姑苏区仓街1号，毗邻平江路与耦园）",
-      "price": "免费",
-      "is_free": "免费",
-      "highlights": "在苏州古城核心的立体园林式奢华街区仁恒仓街，打卡国际公共艺术家霍夫曼创作的巨型装置《华丽的喜鹊》、首店潮牌Pop-up限时快闪店以及周末CJCJ Live不插电露天音乐派对。",
-      "suzhou_transit": "苏州本地地铁1号线相门站3号口出站步行200米直达",
-      "source": "Woods Bagot / 华丽志仓街资讯",
-      "verify_status": "已核实",
-      "url": "https://www.woodsbagot.com/zh/global-studio/news/events/unveiling-cangjie-a-new-luxury-landmark-in-suzhou/",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "仁恒仓街",
-        "潮流快闪",
-        "买手首店",
-        "街区艺术装置"
       ]
     },
     {
@@ -924,42 +774,12 @@
       "source": "苏州本地宝文旅指南",
       "verify_status": "已核实",
       "url": "https://suzhou.bendibao.com/tour/20191218/ly71075.shtm",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "双塔市集",
         "定慧寺银杏",
         "苏式小吃",
         "网红菜场"
-      ]
-    },
-    {
-      "event_id": "yrd_dbaa582de599",
-      "seq": 19,
-      "city": "无锡",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "无锡惠山古镇金秋菊会 & 惠山映月里「机甲奇妙派对」非遗国潮街区",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 95",
-      "heat_score": 95,
-      "time_display": "每日08:00-21:00",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-30",
-      "district": "梁溪区·惠山古镇",
-      "venue": "惠山古镇景区及映月里街区（无锡市梁溪区宝善街18号）",
-      "price": "古镇街区免费（文物古迹区+锡惠名胜区¥70）",
-      "is_free": "免费",
-      "highlights": "11月下旬惠山古镇迎来一年中最绚烂的秋色，400年古银杏与天下第二泉红枫交织，独创“水下菊花”与“悬崖菊瀑布”惊艳出片，毗邻的惠山映月里街区更有非遗泥人体验与国潮演艺。",
-      "suzhou_transit": "苏州高铁18分钟至无锡站，换乘无锡地铁4号线至惠山古镇站出站即达",
-      "source": "新华网江苏频道",
-      "verify_status": "已核实",
-      "url": "http://js.news.cn/20261119/07472d1da86e4e628e8e28c5e6ce8027/c.html",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "惠山古镇",
-        "水下菊花展",
-        "古银杏红枫",
-        "非遗泥人"
       ]
     },
     {
@@ -984,41 +804,11 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1008039",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
         "B站会员购"
-      ]
-    },
-    {
-      "event_id": "yrd_2d21d0437867",
-      "seq": 21,
-      "city": "苏州",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "2026苏州狮子林金秋菊花展 & 古典园林赏秋雅集",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 94",
-      "heat_score": 94,
-      "time_display": "2026.11.01 - 11.30 每日 07:30-17:00",
-      "start_date": "2026-11-01",
-      "end_date": "2026-11-30",
-      "district": "姑苏区·园林路",
-      "venue": "苏州狮子林景区（世界文化遗产）",
-      "price": "¥30（苏州园林卡免费）",
-      "is_free": "免费",
-      "highlights": "苏州市政府文旅重点推介赏秋活动，假山王国狮子林内展出数百品种珍稀秋菊与悬崖菊造型，搭配红枫银杏，构成绝美江南秋景。",
-      "suzhou_transit": "苏州地铁4号线北寺塔站或6号线拙政园苏博站步行可达",
-      "source": "苏州市人民政府官网",
-      "verify_status": "已核实",
-      "url": "http://www.suzhou.gov.cn/",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "古典园林",
-        "金秋菊展",
-        "江南文化",
-        "摄影打卡"
       ]
     },
     {
@@ -1043,42 +833,12 @@
       "source": "中数江南数字艺术中心 / Trip.com",
       "verify_status": "已核实",
       "url": "https://hk.trip.com/events/900061-suzhou-collection/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "山海经光影展",
         "AI数字艺术",
         "苏绣非遗交互",
         "亲子出片"
-      ]
-    },
-    {
-      "event_id": "yrd_ce43c95c80c4",
-      "seq": 22,
-      "city": "上海",
-      "module_code": "B",
-      "category_name": "网红潮流与限时快闪",
-      "title": "2026上海国际视听艺术嘉年华 & 张园/南京西路五大光影快闪",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 94",
-      "heat_score": 94,
-      "time_display": "本周末全天开放（光影秀18:00-22:00）",
-      "start_date": "2026-11-15",
-      "end_date": "2026-11-30",
-      "district": "静安区·南京西路/茂名北路",
-      "venue": "上海张园历史文化街区 & 南京西路商圈",
-      "price": "免费（部分快闪空间需小程序预约）",
-      "is_free": "免费",
-      "highlights": "涵盖沉浸秀演、南京西路光影展、五大高奢与艺术快闪店、视听加油站打卡集礼，海派石库门建筑群与先锋数字艺术交融。",
-      "suzhou_transit": "苏州高铁至上海虹桥站，地铁2号线南京西路站直达张园",
-      "source": "上海本地宝 / 上海张园",
-      "verify_status": "已核实",
-      "url": "https://m.sh.bendibao.com/xiuxian/309467.html",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "张园快闪",
-        "光影艺术展",
-        "打卡集礼",
-        "潮流风尚周"
       ]
     },
     {
@@ -1103,7 +863,7 @@
       "source": "无锡市旅游局 / 搜狐新闻",
       "verify_status": "已核实",
       "url": "https://m.sohu.com/a/1101940785_121106832",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "太湖红嘴鸥",
         "落日游船",
@@ -1228,36 +988,6 @@
       ]
     },
     {
-      "event_id": "yrd_a4704891dac0",
-      "seq": 25,
-      "city": "常州",
-      "module_code": "J",
-      "category_name": "高端生活、运动赛事与亲子",
-      "title": "常州中华恐龙园秋日亲子狂欢季 & 金坛刻纸非遗美育研学体验",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 93",
-      "heat_score": 93,
-      "time_display": "每日09:00-21:00（周末夜公园开放）",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-30",
-      "district": "新北区·环球恐龙城",
-      "venue": "常州中华恐龙园（新北区河海东路60号）及非遗工坊",
-      "price": "¥150起（亲子优惠票）",
-      "is_free": "付费",
-      "highlights": "江苏秋假及初冬亲子出游热门目的地！在常州中华恐龙园畅玩4D过山车、恐龙花车大巡游与夜间光影秀，更可参与常州国家级非遗金坛刻纸与乱针绣亲子研学互动。",
-      "suzhou_transit": "苏州高铁45分钟至常州北站，打车15分钟或乘公交直达环球恐龙城",
-      "source": "新华报业网江苏文旅攻略",
-      "verify_status": "已核实",
-      "url": "https://www.xhby.net/content/s6af6e58ae4b079b9eba7f18d.html",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "中华恐龙园",
-        "亲子主题乐园",
-        "非遗刻纸研学",
-        "周末遛娃"
-      ]
-    },
-    {
       "event_id": "yrd_86631a084406",
       "seq": 192,
       "city": "苏州",
@@ -1279,7 +1009,7 @@
       "source": "苏州湾博物馆 / Trip.com",
       "verify_status": "已核实",
       "url": "https://hk.trip.com/events/900061-suzhou-collection/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "苏州湾博物馆",
         "江南竹刻",
@@ -1309,7 +1039,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007851",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "快闪",
         "预售中",
@@ -1342,6 +1072,35 @@
       "tags": [
         "明星与顶",
         "上海",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_eb1ad6fccc6a",
+      "seq": 639,
+      "city": "杭州",
+      "module_code": "D",
+      "category_name": "Livehouse与喜剧现场",
+      "title": "【二狗推荐】一支麦喜剧专场季｜杭州每周爆笑脱口秀｜西湖精选放松互动解压沉浸式",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 93",
+      "heat_score": 93,
+      "time_display": "2026.12.01 - 2026.12.31",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "district": "杭州市区",
+      "venue": "一支麦小剧场脱口秀｜6楼西湖工联CC（延安路292号工联CC6层614号）",
+      "price": "¥50-192",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】【二狗推荐】一支麦喜剧专场季｜杭州每周爆笑脱口秀｜西湖精选放松互动解压沉浸式，举办场馆：一支麦小剧场脱口秀｜6楼西湖工联CC（延安路292号工联CC6层614号）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州北/苏州站高铁85分钟至杭州东站，换乘杭州地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/367760",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "Live",
+        "杭州",
         "实时票务"
       ]
     },
@@ -1579,7 +1338,7 @@
     },
     {
       "event_id": "yrd_be5cb65ebab0",
-      "seq": 629,
+      "seq": 652,
       "city": "上海",
       "module_code": "F",
       "category_name": "二次元与ACGN泛娱乐",
@@ -1594,12 +1353,12 @@
       "venue": "第一百货商业中心(南京东路店)",
       "price": "¥10起",
       "is_free": "付费",
-      "highlights": "【B站会员购 主题餐厅｜预售中】举办场馆：第一百货商业中心(南京东路店)，当前已有 261 人标记想去。",
+      "highlights": "【B站会员购 主题餐厅｜预售中】举办场馆：第一百货商业中心(南京东路店)，当前已有 263 人标记想去。",
       "suzhou_transit": "苏州站/园区站高铁25分钟至上海虹桥/上海站，换乘上海地铁直达",
       "source": "B站会员购实时接口",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007794",
-      "updated_at": "2026-11-30 13:45:12",
+      "updated_at": "2026-12-01 02:04:54",
       "tags": [
         "B站会员购",
         "主题餐厅",
@@ -1608,7 +1367,7 @@
     },
     {
       "event_id": "yrd_3e7d632f7459",
-      "seq": 630,
+      "seq": 653,
       "city": "上海",
       "module_code": "F",
       "category_name": "二次元与ACGN泛娱乐",
@@ -1623,12 +1382,12 @@
       "venue": "萌果酱谷子咖啡（百联）",
       "price": "¥30起",
       "is_free": "付费",
-      "highlights": "【B站会员购 主题餐厅｜预售中】举办场馆：萌果酱谷子咖啡（百联），当前已有 150 人标记想去。",
+      "highlights": "【B站会员购 主题餐厅｜预售中】举办场馆：萌果酱谷子咖啡（百联），当前已有 152 人标记想去。",
       "suzhou_transit": "苏州站/园区站高铁25分钟至上海虹桥/上海站，换乘上海地铁直达",
       "source": "B站会员购实时接口",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007693",
-      "updated_at": "2026-11-30 13:45:12",
+      "updated_at": "2026-12-01 02:04:54",
       "tags": [
         "B站会员购",
         "主题餐厅",
@@ -2130,11 +1889,11 @@
     },
     {
       "event_id": "yrd_bc4cf9f96a8c",
-      "seq": 621,
+      "seq": 645,
       "city": "无锡",
       "module_code": "H",
       "category_name": "江南在地文化与古镇夜游",
-      "title": "评弹专场《锡阳乐》惠民书场·无锡书码头",
+      "title": "评弹专场演出《锡阳乐》惠民书场·无锡书码头",
       "weekend_status": "本周末进行中",
       "heat_label": "🔥 92",
       "heat_score": 92,
@@ -2145,12 +1904,41 @@
       "venue": "书码头·和平书场（南下塘169-1号）",
       "price": "¥38",
       "is_free": "付费",
-      "highlights": "【猫眼演出实时热销】评弹专场《锡阳乐》惠民书场·无锡书码头，举办场馆：书码头·和平书场（南下塘169-1号）。支持在线选座或电子票快速入场。",
+      "highlights": "【猫眼演出实时热销】评弹专场演出《锡阳乐》惠民书场·无锡书码头，举办场馆：书码头·和平书场（南下塘169-1号）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州站高铁18分钟至无锡站/无锡东站，换乘无锡地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/522673",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "江南在地",
+        "无锡",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_b06f4e965097",
+      "seq": 644,
+      "city": "无锡",
+      "module_code": "H",
+      "category_name": "江南在地文化与古镇夜游",
+      "title": "评弹专场演出《烟雨江南无锡情》·无锡书码头",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 92",
+      "heat_score": 92,
+      "time_display": "2026.12.03 周四",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "district": "无锡市区",
+      "venue": "书码头·和平书场（南下塘169-1号）",
+      "price": "¥38",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】评弹专场演出《烟雨江南无锡情》·无锡书码头，举办场馆：书码头·和平书场（南下塘169-1号）。支持在线选座或电子票快速入场。",
       "suzhou_transit": "苏州站高铁18分钟至无锡站/无锡东站，换乘无锡地铁直达",
       "source": "猫眼演出实时接口",
       "verify_status": "已核实",
       "url": "https://show.maoyan.com/qqw#/detail/389290",
-      "updated_at": "2026-11-30 13:45:12",
+      "updated_at": "2026-12-01 02:04:54",
       "tags": [
         "江南在地",
         "无锡",
@@ -2361,36 +2149,6 @@
       ]
     },
     {
-      "event_id": "yrd_6f55f3cd7dbf",
-      "seq": 34,
-      "city": "无锡",
-      "module_code": "J",
-      "category_name": "高端生活、运动赛事与亲子",
-      "title": "无锡古运河清名桥无人机低空AI旅拍 & 太湖星级酒店金秋蟹宴品鉴季",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 91",
-      "heat_score": 91,
-      "time_display": "每日10:00-21:30",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-30",
-      "district": "梁溪区/滨湖区·清名桥古运河&太湖饭店",
-      "venue": "清名桥历史文化街区游船码头 & 君来太湖饭店/湖滨饭店",
-      "price": "无人机旅拍¥28起 / 星级酒店秋蟹品鉴套餐¥298起",
-      "is_free": "付费",
-      "highlights": "无锡清名桥古运河码头全新上线28元无人机低空AI跟拍生成运河打卡大片，随后可前往太湖畔君来湖滨饭店、太湖饭店品鉴时令太湖膏蟹与江南黑珍珠级秋令私宴。",
-      "suzhou_transit": "苏州高铁18分钟直达无锡站，换乘无锡地铁1号线至南禅寺站或太湖广场站",
-      "source": "新华网江苏频道",
-      "verify_status": "已核实",
-      "url": "http://js.news.cn/20261119/07472d1da86e4e628e8e28c5e6ce8027/c.html",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "无人机AI旅拍",
-        "古运河游船",
-        "金秋大闸蟹宴",
-        "轻奢度假"
-      ]
-    },
-    {
       "event_id": "yrd_89d50c0df2e9",
       "seq": 118,
       "city": "上海",
@@ -2412,7 +2170,7 @@
       "source": "上海市文化和旅游局 / PSA官网",
       "verify_status": "已核实",
       "url": "https://whlyj.sh.gov.cn/wbzx/20260518/5a861af35df44e76b8ccd305f6f96fae.html",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "建筑艺术",
         "当代陶艺",
@@ -2624,35 +2382,6 @@
       ]
     },
     {
-      "event_id": "yrd_be0508237fd5",
-      "seq": 244,
-      "city": "苏州",
-      "module_code": "D",
-      "category_name": "Livehouse与喜剧现场",
-      "title": "清一色领衔主演《失控玩家》| 超强互动爆笑即兴喜剧 | 幽默油条喜剧·苏州站",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 91",
-      "heat_score": 91,
-      "time_display": "2026.11.28 - 11.30",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-30",
-      "district": "苏州市区",
-      "venue": "苏州湾大剧院（东太湖大道12000号）",
-      "price": "¥180-520",
-      "is_free": "付费",
-      "highlights": "【猫眼演出实时热销】清一色领衔主演《失控玩家》| 超强互动爆笑即兴喜剧 | 幽默油条喜剧·苏州站，举办场馆：苏州湾大剧院（东太湖大道12000号）。支持在线选座或电子票快速入场。",
-      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
-      "source": "猫眼演出实时接口",
-      "verify_status": "已核实",
-      "url": "https://show.maoyan.com/qqw#/detail/519253",
-      "updated_at": "2026-11-27 11:39:32",
-      "tags": [
-        "Live",
-        "苏州",
-        "实时票务"
-      ]
-    },
-    {
       "event_id": "yrd_fbba8ed58086",
       "seq": 246,
       "city": "苏州",
@@ -2856,6 +2585,64 @@
       ]
     },
     {
+      "event_id": "yrd_aa3c463a3356",
+      "seq": 635,
+      "city": "苏州",
+      "module_code": "D",
+      "category_name": "Livehouse与喜剧现场",
+      "title": "[9.9元早鸟优惠]「万象天地旁」《不同喜剧脱口秀周一至周六》地铁口直达 | 万象天地四小时免费停车",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 91",
+      "heat_score": 91,
+      "time_display": "2026.12.01 - 12.30",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-30",
+      "district": "苏州市区",
+      "venue": "不同喜剧（金阊街道石路88号太阳广场4楼409室）",
+      "price": "¥9.9-120",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】[9.9元早鸟优惠]「万象天地旁」《不同喜剧脱口秀周一至周六》地铁口直达 | 万象天地四小时免费停车，举办场馆：不同喜剧（金阊街道石路88号太阳广场4楼409室）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/510701",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "Live",
+        "苏州",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_36b8591a9e92",
+      "seq": 633,
+      "city": "上海",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "英国国家剧院现场呈现《仲夏夜之梦》",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 91",
+      "heat_score": 91,
+      "time_display": "2026.12.02 19:00 周三",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "district": "上海市区",
+      "venue": "兰心大戏院（瑞金二路街道茂名南路57号(近长乐路)）",
+      "price": "¥90-200",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】英国国家剧院现场呈现《仲夏夜之梦》，举办场馆：兰心大戏院（瑞金二路街道茂名南路57号(近长乐路)）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州站/园区站高铁25分钟至上海虹桥/上海站，换乘上海地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/516421",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "小众文艺",
+        "上海",
+        "实时票务"
+      ]
+    },
+    {
       "event_id": "yrd_9f8f76392dde",
       "seq": 426,
       "city": "常州",
@@ -2906,7 +2693,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007068",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -2935,7 +2722,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006727",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -3233,6 +3020,35 @@
       ]
     },
     {
+      "event_id": "yrd_8a7d74933701",
+      "seq": 650,
+      "city": "杭州",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "VR展《幻梦奇境·深海启航》VR沉浸体验",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "02月03日 周二 00:00 ~ 12月31日 周四 23:59",
+      "start_date": "2026-02-03",
+      "end_date": "2026-12-31",
+      "district": "杭州同城",
+      "venue": "杭州核心文化空间",
+      "price": "详见活动页",
+      "is_free": "付费",
+      "highlights": "【豆瓣同城本周精选】VR展《幻梦奇境·深海启航》VR沉浸体验，地点：杭州核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
+      "suzhou_transit": "苏州北/苏州站高铁85分钟至杭州东站，换乘杭州地铁直达",
+      "source": "豆瓣同城实时排期",
+      "verify_status": "已核实",
+      "url": "https://www.douban.com/event/37681017/",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "豆瓣同城",
+        "小众文艺",
+        "杭州"
+      ]
+    },
+    {
       "event_id": "yrd_0ceb9beec3b0",
       "seq": 587,
       "city": "杭州",
@@ -3465,35 +3281,6 @@
       ]
     },
     {
-      "event_id": "yrd_a609f5187c4d",
-      "seq": 332,
-      "city": "杭州",
-      "module_code": "C",
-      "category_name": "小众文艺与先锋艺术",
-      "title": "山海宋—南宋XR沉浸展",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 90",
-      "heat_score": 90,
-      "time_display": "09月08日 周二 09:30 ~ 11月30日 周一 17:00",
-      "start_date": "2026-09-08",
-      "end_date": "2026-11-30",
-      "district": "杭州同城",
-      "venue": "杭州核心文化空间",
-      "price": "详见活动页",
-      "is_free": "付费",
-      "highlights": "【豆瓣同城本周精选】山海宋—南宋XR沉浸展，地点：杭州核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
-      "suzhou_transit": "苏州北/苏州站高铁85分钟至杭州东站，换乘杭州地铁直达",
-      "source": "豆瓣同城实时排期",
-      "verify_status": "已核实",
-      "url": "https://www.douban.com/event/38038073/",
-      "updated_at": "2026-11-27 11:39:33",
-      "tags": [
-        "豆瓣同城",
-        "小众文艺",
-        "杭州"
-      ]
-    },
-    {
       "event_id": "yrd_91a1cba60bb3",
       "seq": 346,
       "city": "南京",
@@ -3660,7 +3447,7 @@
       "source": "Trip.com南京艺术展览合集",
       "verify_status": "已核实",
       "url": "https://tw.trip.com/events/%E5%8D%97%E4%BA%AC++The+Ground+Shake+%E5%B0%88%E5%A0%B4-20260624/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "六朝文物",
         "历史特展",
@@ -3893,7 +3680,7 @@
       "source": "新浪财经长三角市集经济报道",
       "verify_status": "已核实",
       "url": "http://k.sina.com.cn/article_3281037352_c390a828019019oo5.html",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "复古古着",
         "独立首饰",
@@ -4015,35 +3802,6 @@
         "豆瓣同城",
         "小众文艺",
         "上海"
-      ]
-    },
-    {
-      "event_id": "yrd_5d8f83298088",
-      "seq": 248,
-      "city": "苏州",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "知弦社评弹茶馆-平江路店",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 90",
-      "heat_score": 90,
-      "time_display": "2026.11.27 - 2026.11.30",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-30",
-      "district": "苏州市区",
-      "venue": "知弦社（平江路306号（平江大院内））",
-      "price": "¥38",
-      "is_free": "付费",
-      "highlights": "【猫眼演出实时热销】知弦社评弹茶馆-平江路店，举办场馆：知弦社（平江路306号（平江大院内））。支持在线选座或电子票快速入场。",
-      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
-      "source": "猫眼演出实时接口",
-      "verify_status": "已核实",
-      "url": "https://show.maoyan.com/qqw#/detail/481365",
-      "updated_at": "2026-11-27 11:39:32",
-      "tags": [
-        "江南在地",
-        "苏州",
-        "实时票务"
       ]
     },
     {
@@ -4333,35 +4091,6 @@
       "tags": [
         "小众文艺",
         "南京",
-        "实时票务"
-      ]
-    },
-    {
-      "event_id": "yrd_82d4daa90388",
-      "seq": 440,
-      "city": "苏州",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "慎德堂评弹茶馆-平江路店",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 90",
-      "heat_score": 90,
-      "time_display": "2026.11.28 - 11.30",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-30",
-      "district": "苏州市区",
-      "venue": "慎德堂评弹茶馆-平江路店（平江街道南石子街11号）",
-      "price": "¥78",
-      "is_free": "付费",
-      "highlights": "【猫眼演出实时热销】慎德堂评弹茶馆-平江路店，举办场馆：慎德堂评弹茶馆-平江路店（平江街道南石子街11号）。支持在线选座或电子票快速入场。",
-      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
-      "source": "猫眼演出实时接口",
-      "verify_status": "已核实",
-      "url": "https://show.maoyan.com/qqw#/detail/390484",
-      "updated_at": "2026-11-27 23:59:02",
-      "tags": [
-        "江南在地",
-        "苏州",
         "实时票务"
       ]
     },
@@ -4740,6 +4469,122 @@
         "豆瓣同城",
         "Live",
         "无锡"
+      ]
+    },
+    {
+      "event_id": "yrd_d364b522edf7",
+      "seq": 636,
+      "city": "苏州",
+      "module_code": "H",
+      "category_name": "江南在地文化与古镇夜游",
+      "title": "印象烟雨·评弹昆曲丝竹·茶馆「可选座」",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "2026.12.01 - 12.06",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-06",
+      "district": "苏州市区",
+      "venue": "印象烟雨·评弹昆曲丝竹·茶馆（观前街与太监弄交叉口西北20米）",
+      "price": "¥88-128",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】印象烟雨·评弹昆曲丝竹·茶馆「可选座」，举办场馆：印象烟雨·评弹昆曲丝竹·茶馆（观前街与太监弄交叉口西北20米）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/471891",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "江南在地",
+        "苏州",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_fff94e26032b",
+      "seq": 637,
+      "city": "苏州",
+      "module_code": "H",
+      "category_name": "江南在地文化与古镇夜游",
+      "title": "翰尔园评弹茶楼-平江路店",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "2026.12.01 - 12.13",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-13",
+      "district": "苏州市区",
+      "venue": "翰尔园评弹茶楼（平江路大儒巷55号）",
+      "price": "¥78-88",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】翰尔园评弹茶楼-平江路店，举办场馆：翰尔园评弹茶楼（平江路大儒巷55号）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/417793",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "江南在地",
+        "苏州",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_51e5cc04b093",
+      "seq": 647,
+      "city": "苏州",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "丝筵·丝路行歌全景沉浸式歌舞餐秀",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "12月01日 周二 11:45 ~ 12月28日 周一 21:00",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-28",
+      "district": "苏州同城",
+      "venue": "苏州核心文化空间",
+      "price": "详见活动页",
+      "is_free": "付费",
+      "highlights": "【豆瓣同城本周精选】丝筵·丝路行歌全景沉浸式歌舞餐秀，地点：苏州核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
+      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
+      "source": "豆瓣同城实时排期",
+      "verify_status": "已核实",
+      "url": "https://www.douban.com/event/37914613/",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "豆瓣同城",
+        "小众文艺",
+        "苏州"
+      ]
+    },
+    {
+      "event_id": "yrd_2029222af0ac",
+      "seq": 651,
+      "city": "南京",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "南京•《谋杀预告》沉浸式悬疑喜剧丨互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "12月01日 周二 19:30 ~ 12月31日 周四 21:00",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "district": "南京同城",
+      "venue": "南京核心文化空间",
+      "price": "详见活动页",
+      "is_free": "付费",
+      "highlights": "【豆瓣同城本周精选】南京•《谋杀预告》沉浸式悬疑喜剧丨互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演，地点：南京核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
+      "suzhou_transit": "苏州站/苏州北高铁75分钟至南京南站/南京站，换乘南京地铁直达",
+      "source": "豆瓣同城实时排期",
+      "verify_status": "已核实",
+      "url": "https://www.douban.com/event/37825486/",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "豆瓣同城",
+        "小众文艺",
+        "南京"
       ]
     },
     {
@@ -5294,35 +5139,6 @@
       ]
     },
     {
-      "event_id": "yrd_48c622d9e6d8",
-      "seq": 579,
-      "city": "苏州",
-      "module_code": "A",
-      "category_name": "明星与顶流现场",
-      "title": "金润吉“金声之年”2026巡回演唱会 生日专场-苏州站",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 90",
-      "heat_score": 90,
-      "time_display": "12月04日 周五 19:30-21:10",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "district": "苏州同城",
-      "venue": "苏州核心文化空间",
-      "price": "详见活动页",
-      "is_free": "付费",
-      "highlights": "【豆瓣同城本周精选】金润吉“金声之年”2026巡回演唱会 生日专场-苏州站，地点：苏州核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
-      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
-      "source": "豆瓣同城实时排期",
-      "verify_status": "已核实",
-      "url": "https://www.douban.com/event/38099896/",
-      "updated_at": "2026-11-30 07:38:13",
-      "tags": [
-        "豆瓣同城",
-        "明星与顶",
-        "苏州"
-      ]
-    },
-    {
       "event_id": "yrd_00981fda7039",
       "seq": 606,
       "city": "上海",
@@ -5352,6 +5168,35 @@
       ]
     },
     {
+      "event_id": "yrd_48c622d9e6d8",
+      "seq": 646,
+      "city": "苏州",
+      "module_code": "A",
+      "category_name": "明星与顶流现场",
+      "title": "金润吉“金声之年”2026巡回演唱会-苏州站",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "12月04日 周五 19:30-21:10",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "district": "苏州同城",
+      "venue": "苏州核心文化空间",
+      "price": "详见活动页",
+      "is_free": "付费",
+      "highlights": "【豆瓣同城本周精选】金润吉“金声之年”2026巡回演唱会-苏州站，地点：苏州核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
+      "suzhou_transit": "苏州市内轨交1-6号线或自驾直达",
+      "source": "豆瓣同城实时排期",
+      "verify_status": "已核实",
+      "url": "https://www.douban.com/event/38099896/",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "豆瓣同城",
+        "明星与顶",
+        "苏州"
+      ]
+    },
+    {
       "event_id": "yrd_064e8f22d496",
       "seq": 154,
       "city": "无锡",
@@ -5373,7 +5218,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007943",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -6222,38 +6067,66 @@
       ]
     },
     {
-      "event_id": "yrd_2576976b7a18",
-      "seq": 120,
-      "city": "杭州",
+      "event_id": "yrd_1c7466b51912",
+      "seq": 648,
+      "city": "上海",
       "module_code": "C",
       "category_name": "小众文艺与先锋艺术",
-      "title": "天目里美术馆「黄梅雨锋」卡婷卡·柏克与童文敏大型对话展",
+      "title": "逸出折叠：现代中国转型中的女报人传奇",
       "weekend_status": "本周末进行中",
-      "heat_label": "🔥 89",
-      "heat_score": 89,
-      "time_display": "周二至周日 12:00-20:00",
-      "start_date": "2026-05-01",
-      "end_date": "2026-11-30",
-      "district": "西湖区·天目里",
-      "venue": "BY ART MATTERS 天目里美术馆1号馆（杭州市西湖区天目山路398号）",
-      "price": "¥90",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "12月06日 周日 15:00-17:00",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "district": "上海同城",
+      "venue": "上海核心文化空间",
+      "price": "详见活动页",
       "is_free": "付费",
-      "highlights": "在伦佐·皮亚诺设计的天目里文化综合体内，呈现德国雕塑家Katinka Bock与中国行为艺术家童文敏围绕自然、身体与时间边界展开的跨文化对话展。",
-      "suzhou_transit": "苏州高铁1小时25分至杭州东站，换乘杭州地铁3号线至古墩路站步行即达",
-      "source": "BY ART MATTERS 天目里美术馆官网",
+      "highlights": "【豆瓣同城本周精选】逸出折叠：现代中国转型中的女报人传奇，地点：上海核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
+      "suzhou_transit": "苏州站/园区站高铁25分钟至上海虹桥/上海站，换乘上海地铁直达",
+      "source": "豆瓣同城实时排期",
       "verify_status": "已核实",
-      "url": "https://www.byartmatters.com/exhibition/detail?id=19",
-      "updated_at": "2026-11-30 13:45:01",
+      "url": "https://www.douban.com/event/38201027/",
+      "updated_at": "2026-12-01 02:04:54",
       "tags": [
-        "当代雕塑",
-        "行为艺术",
-        "天目里",
-        "先锋展览"
+        "豆瓣同城",
+        "小众文艺",
+        "上海"
+      ]
+    },
+    {
+      "event_id": "yrd_14984f0ff167",
+      "seq": 649,
+      "city": "无锡",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "《一路“声”花》——青岛XUAN了室内合唱团流行合唱音乐会——2026太湖文化艺术季暨第25届中国上海国际艺术节无锡分会场（无锡站）",
+      "weekend_status": "本周末进行中",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "12月06日 周日 19:30-21:30",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "district": "无锡同城",
+      "venue": "无锡核心文化空间",
+      "price": "详见活动页",
+      "is_free": "付费",
+      "highlights": "【豆瓣同城本周精选】《一路“声”花》——青岛XUAN了室内合唱团流行合唱音乐会——2026太湖文化艺术季暨第25届中国上海国际艺术节无锡分会场（无锡站），地点：无锡核心文化空间。适合周末文艺看展、沙龙对谈与同城线下探索。",
+      "suzhou_transit": "苏州站高铁18分钟至无锡站/无锡东站，换乘无锡地铁直达",
+      "source": "豆瓣同城实时排期",
+      "verify_status": "已核实",
+      "url": "https://www.douban.com/event/38057990/",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "豆瓣同城",
+        "小众文艺",
+        "无锡"
       ]
     },
     {
       "event_id": "yrd_8477953e83b0",
-      "seq": 631,
+      "seq": 654,
       "city": "上海",
       "module_code": "F",
       "category_name": "二次元与ACGN泛娱乐",
@@ -6273,7 +6146,7 @@
       "source": "B站会员购实时接口",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007941",
-      "updated_at": "2026-11-30 13:45:12",
+      "updated_at": "2026-12-01 02:04:54",
       "tags": [
         "B站会员购",
         "主题餐厅",
@@ -6302,7 +6175,7 @@
       "source": "央视网上海频道",
       "verify_status": "已核实",
       "url": "https://sh.cctv.com/2026/11/13/ARTI8kWowTKMm2NIGC0MLVGl261112.shtml",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "游船剧场",
         "亲子魔幻剧",
@@ -6651,7 +6524,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007714",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -6949,36 +6822,6 @@
       ]
     },
     {
-      "event_id": "yrd_aa3ed4bc407e",
-      "seq": 46,
-      "city": "上海",
-      "module_code": "B",
-      "category_name": "网红潮流与限时快闪",
-      "title": "西班牙设计师品牌 Paloma Wool 限时快闪店 & 静安新空间巡礼",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 88",
-      "heat_score": 88,
-      "time_display": "每日11:00-21:00",
-      "start_date": "2026-11-14",
-      "end_date": "2026-11-30",
-      "district": "静安区·南京西路/张园商圈",
-      "venue": "上海静安核心街区买手空间（近张园/陕西北路）",
-      "price": "免费",
-      "is_free": "免费",
-      "highlights": "巴塞罗那热门先锋女装与艺术品牌Paloma Wool于上海艺术季期间推出11月限时快闪空间，将服装陈列与当代摄影装置结合，是时尚达人周末Citywalk必逛潮流坐标。",
-      "suzhou_transit": "苏州高铁25分钟至上海站，换乘地铁12号线或2号线至南京西路站步行即达",
-      "source": "搜狐时尚 / 网易艺术季报道",
-      "verify_status": "已核实",
-      "url": "https://www.sohu.com/a/1101402671_672680",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "小众设计师品牌",
-        "限时Pop-up",
-        "时尚买手",
-        "上海街拍"
-      ]
-    },
-    {
       "event_id": "yrd_0a7e110ee0aa",
       "seq": 47,
       "city": "上海",
@@ -7000,7 +6843,7 @@
       "source": "上海市人民政府官网",
       "verify_status": "已核实",
       "url": "https://www.shanghai.gov.cn/nw17239/20261116/1a7dfc0771ac4e5f86e4c5691b30f89a.html",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "市民夜校",
         "摄影Citywalk",
@@ -7030,7 +6873,7 @@
       "source": "最酷马拉松报名网 ZUICOOL",
       "verify_status": "已核实",
       "url": "https://zuicool.com/news/archives/322002",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "越野跑赛事",
         "HOKA户外",
@@ -7060,7 +6903,7 @@
       "source": "上海油罐艺术中心官网",
       "verify_status": "已核实",
       "url": "http://tankshanghai.com/zh/exhibition/wangchuanshangyoudeshandian/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "新媒体艺术",
         "油罐艺术中心",
@@ -7090,7 +6933,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007796",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "主题餐厅",
         "预售中",
@@ -7119,7 +6962,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006243",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -7148,7 +6991,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007205",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -7177,66 +7020,10 @@
       "source": "豆瓣同城(无锡)",
       "verify_status": "已核实",
       "url": "https://www.douban.com/event/37882821/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "豆瓣同城",
         "小众文艺"
-      ]
-    },
-    {
-      "event_id": "yrd_8726ae9243ae",
-      "seq": 70,
-      "city": "苏州",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "印象烟雨·评弹昆曲丝竹·茶馆「可选座」",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 85",
-      "heat_score": 85,
-      "time_display": "11月21日 周六 13:00 ~ 11月30日 周一 21:30",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-30",
-      "district": "姑苏区·印象烟雨·评弹昆曲丝竹·茶馆",
-      "venue": "印象烟雨·评弹昆曲丝竹·茶馆 观前街与太监弄交叉口西北20米",
-      "price": "¥69起",
-      "is_free": "付费",
-      "highlights": "【豆瓣同城周末精选】地点：苏州 姑苏区 印象烟雨·评弹昆曲丝竹·茶馆 观前街与太监弄交叉口西北20米（0人参加 · 2人感兴趣）。",
-      "suzhou_transit": "苏州本地地铁/公交直达（市内核心商圈及文博场馆15-40分钟可达）",
-      "source": "豆瓣同城(苏州)",
-      "verify_status": "已核实",
-      "url": "https://www.douban.com/event/37787572/",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "豆瓣同城",
-        "江南在地"
-      ]
-    },
-    {
-      "event_id": "yrd_af279e554ae3",
-      "seq": 74,
-      "city": "苏州",
-      "module_code": "H",
-      "category_name": "江南在地文化与古镇夜游",
-      "title": "翰尔园评弹茶楼-平江路店",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 85",
-      "heat_score": 85,
-      "time_display": "11月21日 周六 12:40 ~ 11月30日 周一 21:10",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-30",
-      "district": "姑苏区·翰尔园评弹茶楼 平江路大儒巷",
-      "venue": "翰尔园评弹茶楼 平江路大儒巷55号",
-      "price": "¥78起",
-      "is_free": "付费",
-      "highlights": "【豆瓣同城周末精选】地点：苏州 姑苏区 翰尔园评弹茶楼 平江路大儒巷55号（0人参加 · 1人感兴趣）。",
-      "suzhou_transit": "苏州本地地铁/公交直达（市内核心商圈及文博场馆15-40分钟可达）",
-      "source": "豆瓣同城(苏州)",
-      "verify_status": "已核实",
-      "url": "https://www.douban.com/event/37674643/",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "豆瓣同城",
-        "江南在地"
       ]
     },
     {
@@ -7261,7 +7048,7 @@
       "source": "豆瓣同城(苏州)",
       "verify_status": "已核实",
       "url": "https://www.douban.com/event/35866026/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "豆瓣同城",
         "江南在地"
@@ -7289,38 +7076,10 @@
       "source": "豆瓣同城(南京)",
       "verify_status": "已核实",
       "url": "https://www.douban.com/event/36362996/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "豆瓣同城",
         "高端生活"
-      ]
-    },
-    {
-      "event_id": "yrd_334a76b80d9a",
-      "seq": 81,
-      "city": "南京",
-      "module_code": "D",
-      "category_name": "Livehouse与喜剧现场",
-      "title": "南京•《谋杀预告》沉浸式悬疑喜剧丨互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 85",
-      "heat_score": 85,
-      "time_display": "11月21日 周六 14:30 ~ 11月30日 周一 21:00",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-30",
-      "district": "雨花台区·雨花剧院沉浸空间剧场 雨花街",
-      "venue": "雨花剧院沉浸空间剧场 雨花街道雨花西路九号3楼(中华门地铁站3号口步行410米)",
-      "price": "¥30起",
-      "is_free": "付费",
-      "highlights": "【豆瓣同城周末精选】地点：南京 雨花台区 雨花剧院沉浸空间剧场 雨花街道雨花西路九号3楼(中华门地铁站3号口步行410米)（1人参加 · 1人感兴趣）。",
-      "suzhou_transit": "苏州北站/苏州站乘高铁约1小时15分抵南京南站，换乘南京地铁1/3号线",
-      "source": "豆瓣同城(南京)",
-      "verify_status": "已核实",
-      "url": "https://www.douban.com/event/37825486/",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "豆瓣同城",
-        "Live"
       ]
     },
     {
@@ -7345,7 +7104,7 @@
       "source": "豆瓣同城(常州)",
       "verify_status": "已核实",
       "url": "https://www.douban.com/event/38083577/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "豆瓣同城",
         "高端生活"
@@ -7373,7 +7132,7 @@
       "source": "豆瓣同城(常州)",
       "verify_status": "已核实",
       "url": "https://www.douban.com/event/38086915/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "豆瓣同城",
         "Live"
@@ -7401,7 +7160,7 @@
       "source": "豆瓣同城(常州)",
       "verify_status": "已核实",
       "url": "https://www.douban.com/event/38121209/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "豆瓣同城",
         "Live"
@@ -7429,63 +7188,7 @@
       "source": "豆瓣同城(常州)",
       "verify_status": "已核实",
       "url": "https://www.douban.com/event/38136447/",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "豆瓣同城",
-        "小众文艺"
-      ]
-    },
-    {
-      "event_id": "yrd_84299d80828f",
-      "seq": 91,
-      "city": "杭州",
-      "module_code": "D",
-      "category_name": "Livehouse与喜剧现场",
-      "title": "【二狗推荐】一支麦喜剧专场季｜杭州每周爆笑脱口秀｜西湖精选放松互动解压沉浸式",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 85",
-      "heat_score": 85,
-      "time_display": "11月21日 周六 15:00 ~ 11月30日 周一 21:00",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-30",
-      "district": "上城区·一支麦小剧场脱口秀｜6楼西湖",
-      "venue": "一支麦小剧场脱口秀｜6楼西湖工联CC 延安路292号工联CC6层614号",
-      "price": "¥39起",
-      "is_free": "付费",
-      "highlights": "【豆瓣同城周末精选】地点：杭州 上城区 一支麦小剧场脱口秀｜6楼西湖工联CC 延安路292号工联CC6层614号（5人参加 · 8人感兴趣）。",
-      "suzhou_transit": "苏州北站/苏州站乘高铁约1小时25分抵杭州东站，换乘杭州地铁直达",
-      "source": "豆瓣同城(杭州)",
-      "verify_status": "已核实",
-      "url": "https://www.douban.com/event/37570581/",
-      "updated_at": "2026-11-30 13:45:01",
-      "tags": [
-        "豆瓣同城",
-        "Live"
-      ]
-    },
-    {
-      "event_id": "yrd_1436c2d89eea",
-      "seq": 97,
-      "city": "杭州",
-      "module_code": "C",
-      "category_name": "小众文艺与先锋艺术",
-      "title": "千岛湖·水之灵大型表演秀（刷身份证入场）",
-      "weekend_status": "本周末进行中",
-      "heat_label": "🔥 85",
-      "heat_score": 85,
-      "time_display": "11月21日 周六 19:30 ~ 11月30日 周一 20:40",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-30",
-      "district": "淳安县·【演出售票】千岛湖水之灵 千",
-      "venue": "【演出售票】千岛湖水之灵 千岛湖镇珍珠大道20号水之灵演艺中心",
-      "price": "¥260起",
-      "is_free": "付费",
-      "highlights": "【豆瓣同城周末精选】地点：杭州 淳安县 【演出售票】千岛湖水之灵 千岛湖镇珍珠大道20号水之灵演艺中心（0人参加 · 2人感兴趣）。",
-      "suzhou_transit": "苏州北站/苏州站乘高铁约1小时25分抵杭州东站，换乘杭州地铁直达",
-      "source": "豆瓣同城(杭州)",
-      "verify_status": "已核实",
-      "url": "https://www.douban.com/event/37754834/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "豆瓣同城",
         "小众文艺"
@@ -7513,7 +7216,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007803",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "电竞赛事",
         "预售中",
@@ -7542,7 +7245,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1001255",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "其他活动",
         "预售中",
@@ -7571,7 +7274,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007715",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -7600,7 +7303,7 @@
       "source": "Trip.com常州文化展览",
       "verify_status": "已核实",
       "url": "https://hk.trip.com/events/%E5%B8%B8%E5%B7%9E++%E6%88%91%E5%80%91%E7%9A%84%E6%99%82%E4%BB%A3%E8%8F%AF%E8%AA%9E%E9%87%91%E6%9B%B2%E6%BC%94%E5%94%B1%E6%9C%83-20260808/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "书画艺术",
         "世界名画潮玩展",
@@ -7630,7 +7333,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006700",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "IP展览",
         "预售中",
@@ -7659,7 +7362,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1005439",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "演唱会",
         "预售中",
@@ -7688,7 +7391,7 @@
       "source": "Trip.com演出 / 前滩31演艺中心",
       "verify_status": "已核实",
       "url": "https://hk.trip.com/events/9072765-2026-shanghai-arts-collection/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "百老汇原版",
         "红磨坊音乐剧",
@@ -7718,7 +7421,7 @@
       "source": "大众点评演出 / 猫眼票务",
       "verify_status": "已核实",
       "url": "https://show.maoyan.com/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "虞书欣",
         "梅奔演唱会",
@@ -7748,7 +7451,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007510",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -7777,7 +7480,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007787",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -7806,7 +7509,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007453",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -7835,7 +7538,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006920",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -7864,7 +7567,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006785",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -7893,7 +7596,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007549",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -7922,7 +7625,7 @@
       "source": "腾讯新闻 / 苏州市文广旅审批公告",
       "verify_status": "已核实",
       "url": "https://news.qq.com/rain/a/20260912A0AL4800",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "体育馆演唱会",
         "港乐经典",
@@ -7952,7 +7655,7 @@
       "source": "国家会展中心（上海）官方排期表",
       "verify_status": "已核实",
       "url": "https://www.neccsh.com/cecsh/exhibitioninfo/exhibitionlist.jspx",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "大型漫展",
         "同人创作",
@@ -8098,7 +7801,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006745",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -8156,7 +7859,7 @@
       "source": "Trip.com演出票务",
       "verify_status": "已核实",
       "url": "https://hk.trip.com/events/900061-suzhou-collection/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "陆虎演唱会",
         "跨年夜专场",
@@ -8455,6 +8158,35 @@
       ]
     },
     {
+      "event_id": "yrd_b1e78b633411",
+      "seq": 641,
+      "city": "南京",
+      "module_code": "A",
+      "category_name": "明星与顶流现场",
+      "title": "南京·正版国漫2.5次元《狐妖小红娘 第三部》演唱会2026巡演 南京站",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 94",
+      "heat_score": 94,
+      "time_display": "2026.12.27 13:30 周日",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "district": "南京市区",
+      "venue": "1701 Live House（安德门大街57号）",
+      "price": "¥126-290",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】南京·正版国漫2.5次元《狐妖小红娘 第三部》演唱会2026巡演 南京站，举办场馆：1701 Live House（安德门大街57号）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州站/苏州北高铁75分钟至南京南站/南京站，换乘南京地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/507179",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "明星与顶",
+        "南京",
+        "实时票务"
+      ]
+    },
+    {
       "event_id": "yrd_3ecea8db6ab3",
       "seq": 140,
       "city": "无锡",
@@ -8476,7 +8208,7 @@
       "source": "扬子晚报 / 紫牛新闻",
       "verify_status": "已核实",
       "url": "https://www.yzwb.net/news/jiangsu/wuxi/202611/t20261112_411738.html",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "独立民谣",
         "十周年巡演",
@@ -8912,7 +8644,7 @@
       "source": "活动网 / 东方演出网1701排期",
       "verify_status": "已核实",
       "url": "https://huodong.com/event/detail/qzbsok",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "1701Livehouse",
         "布鲁斯摇滚",
@@ -8942,7 +8674,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007386",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -9559,35 +9291,6 @@
       ]
     },
     {
-      "event_id": "yrd_7a3a5b398291",
-      "seq": 620,
-      "city": "无锡",
-      "module_code": "C",
-      "category_name": "小众文艺与先锋艺术",
-      "title": "俄罗斯经典传承芭蕾舞剧《天鹅湖》（无锡站）",
-      "weekend_status": "即将开场",
-      "heat_label": "🔥 92",
-      "heat_score": 92,
-      "time_display": "2026.12.24 19:30 周四",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "district": "无锡市区",
-      "venue": "无锡大剧院（大剧院（蠡湖大道金石路口））",
-      "price": "¥100-880",
-      "is_free": "付费",
-      "highlights": "【猫眼演出实时热销】俄罗斯经典传承芭蕾舞剧《天鹅湖》（无锡站），举办场馆：无锡大剧院（大剧院（蠡湖大道金石路口））。支持在线选座或电子票快速入场。",
-      "suzhou_transit": "苏州站高铁18分钟至无锡站/无锡东站，换乘无锡地铁直达",
-      "source": "猫眼演出实时接口",
-      "verify_status": "已核实",
-      "url": "https://show.maoyan.com/qqw#/detail/502109",
-      "updated_at": "2026-11-30 13:45:12",
-      "tags": [
-        "小众文艺",
-        "无锡",
-        "实时票务"
-      ]
-    },
-    {
       "event_id": "yrd_73386a6afd19",
       "seq": 419,
       "city": "常州",
@@ -9642,35 +9345,6 @@
       "tags": [
         "小众文艺",
         "杭州",
-        "实时票务"
-      ]
-    },
-    {
-      "event_id": "yrd_9b609bdbd1bc",
-      "seq": 622,
-      "city": "常州",
-      "module_code": "C",
-      "category_name": "小众文艺与先锋艺术",
-      "title": "星耀云境丨次元盛典",
-      "weekend_status": "即将开场",
-      "heat_label": "🔥 92",
-      "heat_score": 92,
-      "time_display": "2026.12.26 / 12.27",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "district": "常州市区",
-      "venue": "星耀云境·次元盛典（新桥街道乐山路99号星耀城吾悦广场1F中庭）",
-      "price": "¥19.9",
-      "is_free": "付费",
-      "highlights": "【猫眼演出实时热销】星耀云境丨次元盛典，举办场馆：星耀云境·次元盛典（新桥街道乐山路99号星耀城吾悦广场1F中庭）。支持在线选座或电子票快速入场。",
-      "suzhou_transit": "苏州站高铁40分钟至常州站/常州北站，换乘常州地铁1/2号线直达",
-      "source": "猫眼演出实时接口",
-      "verify_status": "已核实",
-      "url": "https://show.maoyan.com/qqw#/detail/521768",
-      "updated_at": "2026-11-30 13:45:12",
-      "tags": [
-        "小众文艺",
-        "常州",
         "实时票务"
       ]
     },
@@ -9845,6 +9519,35 @@
       "tags": [
         "小众文艺",
         "无锡",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_df9b48a34652",
+      "seq": 638,
+      "city": "杭州",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "第四届钱塘国际戏剧嘉年华 | 舞蹈诗剧《只此青绿》——舞绘千里江山图",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 92",
+      "heat_score": 92,
+      "time_display": "2027.01.08 / 01.09",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "district": "杭州市区",
+      "venue": "金沙湖大剧院（金沙大道与怀柔巷交叉口）",
+      "price": "¥99-1800",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】第四届钱塘国际戏剧嘉年华 | 舞蹈诗剧《只此青绿》——舞绘千里江山图，举办场馆：金沙湖大剧院（金沙大道与怀柔巷交叉口）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州北/苏州站高铁85分钟至杭州东站，换乘杭州地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/503355",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "小众文艺",
+        "杭州",
         "实时票务"
       ]
     },
@@ -10305,7 +10008,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007529",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -10479,7 +10182,7 @@
       "source": "CAFEEX 咖啡与饮品展览会官网",
       "verify_status": "已核实",
       "url": "https://www.cafeex.com.cn/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "CAFEEX咖啡节",
         "精品咖啡烘焙",
@@ -10604,6 +10307,35 @@
       ]
     },
     {
+      "event_id": "yrd_2d6b5e5045dc",
+      "seq": 634,
+      "city": "上海",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "演艺厅高清放映 - 《请问最近的无障碍厕所在哪里》",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 91",
+      "heat_score": 91,
+      "time_display": "2026.12.30 19:00 周三",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "district": "上海市区",
+      "venue": "上海交响乐团音乐厅（湖南路街道复兴中路1380号(近宝庆路)）",
+      "price": "¥120",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】演艺厅高清放映 - 《请问最近的无障碍厕所在哪里》，举办场馆：上海交响乐团音乐厅（湖南路街道复兴中路1380号(近宝庆路)）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州站/园区站高铁25分钟至上海虹桥/上海站，换乘上海地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/519349",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "小众文艺",
+        "上海",
+        "实时票务"
+      ]
+    },
+    {
       "event_id": "yrd_3e6f77de215c",
       "seq": 212,
       "city": "上海",
@@ -10658,6 +10390,35 @@
       "tags": [
         "小众文艺",
         "杭州",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_c744f1e8cc01",
+      "seq": 642,
+      "city": "南京",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "京剧《亡蜀鉴》《逍遥津》",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "2026.12.11 19:30 周五",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "district": "南京市区",
+      "venue": "江南剧院（五老村街道延龄巷5号(近太平南路)）",
+      "price": "¥60-280",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】京剧《亡蜀鉴》《逍遥津》，举办场馆：江南剧院（五老村街道延龄巷5号(近太平南路)）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州站/苏州北高铁75分钟至南京南站/南京站，换乘南京地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/518501",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "小众文艺",
+        "南京",
         "实时票务"
       ]
     },
@@ -10865,6 +10626,35 @@
       ]
     },
     {
+      "event_id": "yrd_1eded4476244",
+      "seq": 640,
+      "city": "杭州",
+      "module_code": "C",
+      "category_name": "小众文艺与先锋艺术",
+      "title": "周宏伟、杨霞云、楼胜领衔主演婺剧《三打白骨精》",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 90",
+      "heat_score": 90,
+      "time_display": "2027.01.08 19:30 周五",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "district": "杭州市区",
+      "venue": "杭州剧院（体育场路武林广场29号）",
+      "price": "¥80-580",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】周宏伟、杨霞云、楼胜领衔主演婺剧《三打白骨精》，举办场馆：杭州剧院（体育场路武林广场29号）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州北/苏州站高铁85分钟至杭州东站，换乘杭州地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/521778",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "小众文艺",
+        "杭州",
+        "实时票务"
+      ]
+    },
+    {
       "event_id": "yrd_fc49397bb295",
       "seq": 617,
       "city": "杭州",
@@ -10915,7 +10705,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006875",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -11039,8 +10829,37 @@
       ]
     },
     {
+      "event_id": "yrd_e2f647ad2c3d",
+      "seq": 656,
+      "city": "杭州",
+      "module_code": "F",
+      "category_name": "二次元与ACGN泛娱乐",
+      "title": "杭州·12.12《爱乐之城》经典影视作品交响音乐会",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 89",
+      "heat_score": 89,
+      "time_display": "2026.12.12",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "district": "西湖区·浙江省人民大会堂",
+      "venue": "浙江省人民大会堂",
+      "price": "¥50起",
+      "is_free": "付费",
+      "highlights": "【B站会员购 音乐会｜预售中】举办场馆：浙江省人民大会堂。",
+      "suzhou_transit": "苏州北/苏州站高铁85分钟至杭州东站，换乘杭州地铁直达",
+      "source": "B站会员购实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.bilibili.com/platform/detail.html?id=1008409",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "B站会员购",
+        "音乐会",
+        "杭州"
+      ]
+    },
+    {
       "event_id": "yrd_1854cb08b188",
-      "seq": 633,
+      "seq": 659,
       "city": "无锡",
       "module_code": "F",
       "category_name": "二次元与ACGN泛娱乐",
@@ -11060,7 +10879,7 @@
       "source": "B站会员购实时接口",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1004126",
-      "updated_at": "2026-11-30 13:45:12",
+      "updated_at": "2026-12-01 02:04:54",
       "tags": [
         "B站会员购",
         "音乐会",
@@ -11176,7 +10995,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007285",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -11242,6 +11061,35 @@
       ]
     },
     {
+      "event_id": "yrd_7a3a5b398291",
+      "seq": 660,
+      "city": "无锡",
+      "module_code": "F",
+      "category_name": "二次元与ACGN泛娱乐",
+      "title": "无锡·【12.24】俄罗斯经典传承芭蕾舞剧《天鹅湖》",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 89",
+      "heat_score": 89,
+      "time_display": "2026.12.24",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "district": "滨湖区·无锡大剧院",
+      "venue": "无锡大剧院",
+      "price": "¥50起",
+      "is_free": "付费",
+      "highlights": "【B站会员购 其他演出｜预售中】举办场馆：无锡大剧院。",
+      "suzhou_transit": "苏州站高铁18分钟至无锡站/无锡东站，换乘无锡地铁直达",
+      "source": "B站会员购实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.bilibili.com/platform/detail.html?id=1008327",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "B站会员购",
+        "其他演出",
+        "无锡"
+      ]
+    },
+    {
       "event_id": "yrd_6efa9c1900e9",
       "seq": 391,
       "city": "南京",
@@ -11297,6 +11145,35 @@
         "高端生活",
         "南京",
         "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_9b609bdbd1bc",
+      "seq": 661,
+      "city": "常州",
+      "module_code": "F",
+      "category_name": "二次元与ACGN泛娱乐",
+      "title": "【免费活动】常州·星耀云镜▪次元盛典",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 89",
+      "heat_score": 89,
+      "time_display": "2026.12.26 - 12.27",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "district": "新北区·常州星耀城吾悦广场",
+      "venue": "常州星耀城吾悦广场",
+      "price": "免费预约/免票",
+      "is_free": "免费",
+      "highlights": "【B站会员购 其他活动｜预售中】举办场馆：常州星耀城吾悦广场，当前已有 8 人标记想去。",
+      "suzhou_transit": "苏州站高铁40分钟至常州站/常州北站，换乘常州地铁1/2号线直达",
+      "source": "B站会员购实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.bilibili.com/platform/detail.html?id=1008368",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "B站会员购",
+        "其他活动",
+        "常州"
       ]
     },
     {
@@ -11504,30 +11381,88 @@
     },
     {
       "event_id": "yrd_82368872e113",
-      "seq": 632,
+      "seq": 643,
+      "city": "南京",
+      "module_code": "J",
+      "category_name": "高端生活、运动赛事与亲子",
+      "title": "[正版]奥特曼系列舞台剧《奥特传奇之英雄归来》60周年荣誉回归全国巡演",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 89",
+      "heat_score": 89,
+      "time_display": "2027.01.02 周六",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "district": "南京市区",
+      "venue": "南京文化艺术中心（长江路101号）",
+      "price": "¥70-336",
+      "is_free": "付费",
+      "highlights": "【猫眼演出实时热销】[正版]奥特曼系列舞台剧《奥特传奇之英雄归来》60周年荣誉回归全国巡演，举办场馆：南京文化艺术中心（长江路101号）。支持在线选座或电子票快速入场。",
+      "suzhou_transit": "苏州站/苏州北高铁75分钟至南京南站/南京站，换乘南京地铁直达",
+      "source": "猫眼演出实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.maoyan.com/qqw#/detail/514309",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "高端生活",
+        "南京",
+        "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_2a9b09b0e584",
+      "seq": 657,
       "city": "南京",
       "module_code": "F",
       "category_name": "二次元与ACGN泛娱乐",
-      "title": "南京·1月2日 奥特曼系列舞台剧《奥特传奇之英雄归来》60周年荣誉回归全国巡演 南京文化艺术中心",
+      "title": "南京·CMOS二游嘉年华",
       "weekend_status": "即将开场",
       "heat_label": "🔥 89",
       "heat_score": 89,
       "time_display": "2027.01.02",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "district": "玄武区·南京文化艺术中心",
-      "venue": "南京文化艺术中心",
-      "price": "¥70起",
+      "district": "玄武区·南京六角广场",
+      "venue": "南京六角广场",
+      "price": "¥98起",
       "is_free": "付费",
-      "highlights": "【B站会员购 其他演出｜预售中】举办场馆：南京文化艺术中心，当前已有 124 人标记想去。",
+      "highlights": "【B站会员购 漫展｜预售中】举办场馆：南京六角广场，当前已有 43 人标记想去。",
       "suzhou_transit": "苏州站/苏州北高铁75分钟至南京南站/南京站，换乘南京地铁直达",
       "source": "B站会员购实时接口",
       "verify_status": "已核实",
-      "url": "https://show.bilibili.com/platform/detail.html?id=1007258",
-      "updated_at": "2026-11-30 13:45:12",
+      "url": "https://show.bilibili.com/platform/detail.html?id=1008280",
+      "updated_at": "2026-12-01 02:04:54",
       "tags": [
         "B站会员购",
-        "其他演出",
+        "漫展",
+        "南京"
+      ]
+    },
+    {
+      "event_id": "yrd_93429c7bdc24",
+      "seq": 658,
+      "city": "南京",
+      "module_code": "F",
+      "category_name": "二次元与ACGN泛娱乐",
+      "title": "南京·超电动漫游戏嘉年华--跨年跨次元",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 89",
+      "heat_score": 89,
+      "time_display": "2027.01.02 - 01.03",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "district": "秦淮区·南京鹏欣·水游城",
+      "venue": "南京鹏欣·水游城",
+      "price": "¥49起",
+      "is_free": "付费",
+      "highlights": "【B站会员购 漫展｜预售中】举办场馆：南京鹏欣·水游城，当前已有 6 人标记想去。",
+      "suzhou_transit": "苏州站/苏州北高铁75分钟至南京南站/南京站，换乘南京地铁直达",
+      "source": "B站会员购实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.bilibili.com/platform/detail.html?id=1008405",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "B站会员购",
+        "漫展",
         "南京"
       ]
     },
@@ -11616,6 +11551,35 @@
         "高端生活",
         "无锡",
         "实时票务"
+      ]
+    },
+    {
+      "event_id": "yrd_a9615c02d055",
+      "seq": 655,
+      "city": "杭州",
+      "module_code": "F",
+      "category_name": "二次元与ACGN泛娱乐",
+      "title": "杭州·逆转裁判同人only1.0",
+      "weekend_status": "即将开场",
+      "heat_label": "🔥 89",
+      "heat_score": 89,
+      "time_display": "2027.01.09",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "district": "拱墅区·杭州大厦中央商城Zp",
+      "venue": "杭州大厦中央商城Zpark街区",
+      "price": "¥78起",
+      "is_free": "付费",
+      "highlights": "【B站会员购 Only同人展｜预售中】举办场馆：杭州大厦中央商城Zpark街区，当前已有 31 人标记想去。",
+      "suzhou_transit": "苏州北/苏州站高铁85分钟至杭州东站，换乘杭州地铁直达",
+      "source": "B站会员购实时接口",
+      "verify_status": "已核实",
+      "url": "https://show.bilibili.com/platform/detail.html?id=1007908",
+      "updated_at": "2026-12-01 02:04:54",
+      "tags": [
+        "B站会员购",
+        "Only同人展",
+        "杭州"
       ]
     },
     {
@@ -11727,7 +11691,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006528",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -11756,7 +11720,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006603",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -11785,7 +11749,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007343",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -11814,7 +11778,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006932",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -11843,7 +11807,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007500",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -11872,7 +11836,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007730",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -11901,7 +11865,7 @@
       "source": "Trip.com常州演出频道",
       "verify_status": "已核实",
       "url": "https://hk.trip.com/events/%E5%B8%B8%E5%B7%9E++2026%E5%B8%82%E6%B0%91%E9%9F%B3%E6%A8%82%E6%9C%83%E6%B5%B7%E6%A3%A0%E8%8A%B1%E9%96%8B%E5%94%AF%E7%BE%8E%E5%9C%8B%E9%A2%A8%E8%A6%96%E8%81%BD%E9%9F%B3%E6%A8%82%E6%9C%83-20261028/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "国风音乐会",
         "民乐交响",
@@ -11931,7 +11895,7 @@
       "source": "Trip.com无锡最新演出资讯",
       "verify_status": "已核实",
       "url": "https://tw.trip.com/events/900278-wuxi-collection/",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "独立音乐",
         "杨海崧",
@@ -11961,7 +11925,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007962",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "Only同人展",
         "预售中",
@@ -11990,7 +11954,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1004127",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "音乐会",
         "预售中",
@@ -12019,7 +11983,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007747",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "漫展",
         "预售中",
@@ -12048,7 +12012,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006729",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "话剧",
         "预售中",
@@ -12077,7 +12041,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1007253",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "音乐会",
         "预售中",
@@ -12106,7 +12070,7 @@
       "source": "Bilibili会员购官方API",
       "verify_status": "已核实",
       "url": "https://show.bilibili.com/platform/detail.html?id=1006104",
-      "updated_at": "2026-11-30 13:45:01",
+      "updated_at": "2026-12-01 02:04:38",
       "tags": [
         "音乐会",
         "预售中",
